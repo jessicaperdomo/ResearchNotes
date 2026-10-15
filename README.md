@@ -2,34 +2,40 @@
 Notes for papers in Neuroscience Computational, Neurosecurity, Cognitive, Cybersecurity.
 
 # Model Note
+Following the model below:
 
 --------------------------------------------------
-# Paper
+## Paper
 
-## Citation
-Authors, year, title.
+### Tags
+Subjects
 
-## Research question
+### Citation
+Authors. 
+Title.
+
+### Research question
 What question did the authors try to answer?
 
-## Problem
-What problem exists?
+### Scope
+What problem exists? Which problem the survey try to resolve?
 
-## Dataset
+### Dataset
 What data did they use?
 
-## Method
+### Method
 What did they do?
 
-## Results
+### Main findings
 What did they discover?
 
-## Limitations
+### Limitations and open challenges
 What did they not resolve?
 
-## My questions
+### My questions
 What did I not understand?
 
-## My ideas
+### My ideas
 What would I do differently?
+
 ---------------------------------------------------
